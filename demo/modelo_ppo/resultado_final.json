@@ -1,0 +1,15 @@
+{
+  "tasaExito": 0.802,
+  "pasosExitoMedio": 54.418952618453865,
+  "recompensaMedia": 0.6807666661590338,
+  "tasaExitoDeterminista": 0.446,
+  "pasosExitoMedioDeterminista": 19.932735426008968,
+  "recompensaMediaDeterminista": 0.4213055531978607,
+  "diferenciaEstocasticaDeterminista": 0.35600000000000004,
+  "episodiosEntrenamiento": 18801,
+  "episodiosExitoEntrenamiento": 5086,
+  "segundos": 1507.7,
+  "pasosSolicitados": 1000000,
+  "pasosReales": 1000448,
+  "pasosPorSegundo": 663.6
+}

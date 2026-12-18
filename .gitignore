@@ -1,0 +1,9 @@
+venv/
+venv_rllib/
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+~$*
+runs/
+demo/pruebas_locales/

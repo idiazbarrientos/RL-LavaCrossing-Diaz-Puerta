@@ -1,0 +1,174 @@
+{
+  "_nota": "Lo escribe src/ajuste.py (Fase 1). Las claves dqn_propio, ppo_propio y appo_propio guardan solo los valores ajustados; el resto sale de HIPERPARAMETROS de cada *_propio.py. Las versiones RLlib se traducen desde las propias (src/traduccion_rllib.py) y aquí solo se guardan sus excepciones (las que ajusta ajuste.py o se fijan a mano, por ejemplo training_intensity de dqn_rllib). betaCombinacion es el beta de la Fase B combinada, se elige tras la Fase B.",
+  "ppo_propio": {
+    "lr": 0.001,
+    "coefEntropia": 0.01,
+    "nPasos": 512,
+    "clip": 0.2
+  },
+  "_registro": {
+    "ppo_propio": {
+      "fecha": "2026-12-05",
+      "pasos": 300000,
+      "semillas": [
+        100,
+        101
+      ],
+      "condicion": "manhattan beta=0.5 imagen",
+      "criterio": "éxito final estocástico medio; desempate: área bajo la curva y éxito en entrenamiento"
+    },
+    "appo_propio": {
+      "fecha": "2026-12-05",
+      "pasos": 300000,
+      "semillas": [
+        100,
+        101
+      ],
+      "condicion": "manhattan beta=0.5 imagen",
+      "criterio": "éxito final estocástico medio; desempate: área bajo la curva y éxito en entrenamiento"
+    },
+    "dqn_propio": {
+      "fecha": "2026-12-05",
+      "pasos": 300000,
+      "semillas": [
+        100,
+        101
+      ],
+      "condicion": "manhattan beta=0.5 imagen",
+      "criterio": "éxito final estocástico medio; desempate: área bajo la curva y éxito en entrenamiento"
+    },
+    "ppo_rllib": {
+      "fecha": "2026-12-05",
+      "pasos": 300000,
+      "semillas": [
+        100,
+        101
+      ],
+      "condicion": "manhattan beta=0.5 imagen",
+      "criterio": "éxito final estocástico medio; desempate: área bajo la curva y éxito en entrenamiento"
+    },
+    "appo_rllib": {
+      "fecha": "2026-12-05",
+      "pasos": 300000,
+      "semillas": [
+        100,
+        101
+      ],
+      "condicion": "manhattan beta=0.5 imagen",
+      "criterio": "éxito final estocástico medio; desempate: área bajo la curva y éxito en entrenamiento"
+    }
+  },
+  "appo_propio": {
+    "lr": 0.001,
+    "coefEntropia": 0.01,
+    "trayectoriasPorLote": 8,
+    "clip": 0.2
+  },
+  "dqn_propio": {
+    "lr": 0.001,
+    "epsFraccion": 0.5,
+    "frecuenciaObjetivo": 1000,
+    "doble": false
+  },
+  "ppo_rllib": {
+    "lr": 0.001,
+    "entropy_coeff": 0.0
+  },
+  "appo_rllib": {
+    "lr": 0.0001,
+    "entropy_coeff": 0.0
+  },
+  "betaCombinacion": 0.1,
+  "_seleccionBeta": {
+    "criterio": "por algoritmo, menor media de pasos hasta 80% entre las corridas que lo alcanzaron; si ninguna lo alcanza, mayor éxito final medio; mayoría entre algoritmos; empate favorece beta menor",
+    "ganadores_por_algoritmo": {
+      "dqn_propio": 0.1,
+      "ppo_propio": 0.1,
+      "appo_propio": 1.0
+    },
+    "votos": {
+      "0.1": 2,
+      "1.0": 1
+    },
+    "resultados_por_algoritmo": {
+      "dqn_propio": [
+        [
+          0.1,
+          [
+            0,
+            0.008
+          ],
+          0.008
+        ],
+        [
+          0.5,
+          [
+            0,
+            0.0064
+          ],
+          0.0064
+        ],
+        [
+          1.0,
+          [
+            0,
+            0.0068000000000000005
+          ],
+          0.0068000000000000005
+        ]
+      ],
+      "ppo_propio": [
+        [
+          0.1,
+          [
+            0,
+            0.142
+          ],
+          0.142
+        ],
+        [
+          0.5,
+          [
+            0,
+            0.126
+          ],
+          0.126
+        ],
+        [
+          1.0,
+          [
+            0,
+            0.1384
+          ],
+          0.1384
+        ]
+      ],
+      "appo_propio": [
+        [
+          0.1,
+          [
+            0,
+            0.0212
+          ],
+          0.0212
+        ],
+        [
+          0.5,
+          [
+            0,
+            0.0864
+          ],
+          0.0864
+        ],
+        [
+          1.0,
+          [
+            0,
+            0.10800000000000001
+          ],
+          0.10800000000000001
+        ]
+      ]
+    }
+  }
+}

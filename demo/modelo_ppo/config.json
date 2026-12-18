@@ -1,0 +1,25 @@
+{
+  "algoritmo": "ppo_propio",
+  "envId": "MiniGrid-LavaCrossingS9N1-v0",
+  "semilla": 0,
+  "pasosTotales": 1000000,
+  "gamma": 0.99,
+  "shaping": "manhattan",
+  "beta": 0.1,
+  "observacion": "peligro",
+  "framesApilados": 1,
+  "nivelFijo": false,
+  "featuresDim": 128,
+  "intervaloEval": 25000,
+  "episodiosEval": 50,
+  "episodiosFinal": 500,
+  "semillaEval": 10000,
+  "epsEval": 0.05,
+  "dirSalida": "/Users/ignaciodiaz/Documents/ProyectosS2/RL/runs/faseB",
+  "hiperparametros": {
+    "lr": 0.001,
+    "coefEntropia": 0.01,
+    "nPasos": 512,
+    "clip": 0.2
+  }
+}

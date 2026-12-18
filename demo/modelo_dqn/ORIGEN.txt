@@ -1,0 +1,1 @@
+Copia del modelo final de runs/faseA/dqn_propio_ninguno_MiniGrid-LavaCrossingS9N1-v0_s0. Se reproduce sin entrenar y sin shaping.

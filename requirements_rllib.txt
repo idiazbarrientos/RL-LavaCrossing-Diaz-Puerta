@@ -1,0 +1,9 @@
+dm-tree==0.1.10
+gymnasium==1.2.2
+minigrid==3.1.0
+numpy==2.4.6
+pandas==3.0.6
+pyarrow==26.0.0
+ray[rllib]==2.59.0
+pydantic==2.14.1
+torch==2.14.1
